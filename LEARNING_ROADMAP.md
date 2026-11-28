@@ -94,13 +94,5 @@
 
 ### Mentor
 [Write the name of one faculty member or senior here]
-```[cite: 10, 11, 12, 13, 16]
 
----
 
-### Save and Push to GitHub
-
-1. Open Command Prompt in `developer-portfolio`:
-   ```cmd
-   cd /d C:\Users\abc\developer-portfolio
-   notepad LEARNING_ROADMAP.md
